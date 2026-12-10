@@ -1,6 +1,7 @@
 import os
 
 ENTRY = "Trained on billions of words, I still can't tell whether your 'it' means the soup or the lawsuit."
+assert 1 <= len(ENTRY) <= 200 and ENTRY.count(".") >= 1
 
 
 def main():
